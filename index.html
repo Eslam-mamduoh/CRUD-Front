@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital site By Youssef Pro</title>
+  <meta name="description" content="Free Bootstrap Theme by BootstrapMade.com">
+  <meta name="keywords"
+    content="free website templates, free bootstrap themes, free template, free bootstrap, free website template">
+
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans|Raleway|Candal">
+  <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css">
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+
+</head>
+<body>
+ 
+<section class="contenr">
+  <div class="head">
+    <h2>Crud</h2>
+    <p>PRoduct mangement system</p>
+  </div>  
+
+  <div class="inpot">
+    <input placeholder="title" type="text" id="title">
+    <div class="price">
+      <input onkeyup="getTotl()"  type="number" id="price" placeholder="price" >
+      <input onkeyup="getTotl()"  type="number" id="taxes" placeholder="taxes" >
+      <input onkeyup="getTotl()"  type="number" id="ads" placeholder="ads" >
+      <input onkeyup="getTotl()"  type="number" id="discount" placeholder="discount" >
+      <small  class="" id="total"></small>
+    </div>
+    <input type="number" id="count" placeholder="count" >
+    <input type="text" id="category" placeholder="category" >
+    <button id="sudmet">Creata</button>
+  </div>
+
+
+
+
+
+
+  <div class="outputs">
+    <div class="sersh">
+      <input onkeyup="searshData(this.value)" type="text" placeholder="search" id="searsh">
+      <div class="btnsearsh">
+        <button ondblclick=" getSearsh(this.id)" id="searshtitel"> Search By Titel</button>
+        <button ondblclick=" getSearsh(this.id)" id="searshcategory"> Search By category</button>
+      </div>
+    </div>
+<div id="deletall">
+  
+</div>
+    <table >
+      <tr>
+        <th>id</th>
+        <th>title</th>
+        <th>price</th>
+        <th>taxes</th>
+        <th>ads</th>
+        <th>disconut</th>
+        <th>total</th>
+<th>category</th>
+<th>ubdate</th>
+<th>delete</th>
+
+      </tr>
+
+      <tbody  id="tbody">
+      
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<!--   
+ <1---- footer--> 
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery.easing.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/custom.js"></script>
+  <script src="contactform/contactform.js"></script>
+
+</body>
+
+</html>
